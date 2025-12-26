@@ -8,7 +8,7 @@
 Объект, который управляется контейнером Spring IoC (Inversion of Control) называется **Spring Bean**. Бины создаются, инициализируются, управляются и уничтожаются контейнером Spring в зависимости от их конфигурации.
   
 Ядром контейнера внедрения зависимостей в Spring служит интерфейс [**BeenFactory**](https://docs.spring.io/spring-framework/docs/current/javadoc-api/org/springframework/beans/factory/BeanFactory.html), который отвечает за управление компонентами Spring Beans, в том числе их зависимостями и жизненными циклами. Термин компонент **Spring Веап** употребляется в Spring для обозначения любого компонента, управляемого контейнером.
-За конфигурирование **Spring Веап** отвечает реализация интерфейса [**BeenDefinition**](https://docs.spring.io/spring-framework/docs/current/javadoc-api/org/springframework/beans/factory/config/BeanDefinition.html).  
+За конфигурирование **Spring Веап** отвечает реализация интерфейса [**BeenDefinition**](https://docs.spring.io/spring-framework/docs/current/javadoc-api/org/springframework/beans/factory/config/BeanDefinition.html).....   
 
 Интерфейс ApplicationContext служит расширением интерфейса BeanFactory в Spring. Помимо услуг no внедрению зависимостей, интерфейс Application Context предоставляет такие услуги, как транзакции и АОП, источник сообщений для интернационализации (i18n), обработка событий в приложениях и пр. Это интерфейс к которым мы будем работать при разработки приложения.
 
